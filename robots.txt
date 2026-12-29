@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://skidush-mp3.github.io/sitemap.xml
